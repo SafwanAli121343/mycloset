@@ -3,7 +3,7 @@ import Link from "next/link";
 import { EULA_SECTIONS as sections } from "@/lib/legal/content";
 
 export const metadata: Metadata = {
-  title: "End User License Agreement | MYCLOSET",
+  title: "End User License Agreement | MYCL00SET",
 };
 
 const FONT = { fontFamily: "Arial, sans-serif" };
@@ -13,7 +13,7 @@ export default function EulaPage() {
     <main className="min-h-screen bg-white text-black" style={FONT}>
       <div className="max-w-2xl mx-auto px-6 py-16">
         <p className="text-xs uppercase tracking-[0.16em] text-gray-400 mb-3" style={FONT}>
-          MYCLOSET
+          MYCL00SET
         </p>
         <h1 className="text-2xl font-bold uppercase tracking-[0.06em] mb-2" style={FONT}>
           End User License Agreement

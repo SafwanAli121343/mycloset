@@ -12,9 +12,9 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "MYCLOSET",
+  title: "MYCL00SET",
   description: "Your personal wardrobe, styled.",
-  appleWebApp: { capable: true, statusBarStyle: "default", title: "mycloset" },
+  appleWebApp: { capable: true, statusBarStyle: "default", title: "mycl00set" },
 };
 
 // viewportFit: "cover" lets content draw under the iPhone notch/Dynamic Island so the

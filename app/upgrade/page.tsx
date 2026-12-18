@@ -23,7 +23,7 @@ const ONE_TIME: { id: Product; name: string; price: string; note: string }[] = [
   { id: "wardrobe_scan", name: "Full Wardrobe Analysis", price: "$0.99", note: "Your wardrobe report: score, gaps, colors and weaknesses. Use it from the Wardrobe page." },
 ];
 const SUMMARY: Record<Product, string> = {
-  pro: "MyCloset Pro: $4.99 a month, renews monthly until canceled",
+  pro: "MyCl00set Pro: $4.99 a month, renews monthly until canceled",
   item_scan_2: "5 Item Analyses: $0.99",
   wardrobe_scan: "Full Wardrobe Analysis: $0.99",
 };
@@ -89,7 +89,7 @@ export default function UpgradePage() {
       const s = await fetch("/api/billing/status", { cache: "no-store" }).then(r => r.json()).catch(() => null);
       if (s && (!before || s.tier !== before.tier || s.itemScans > before.item || s.wardrobeScans > before.wardrobe)) {
         await ent.refresh();
-        return s.tier === "pro" && before?.tier !== "pro" ? "You're on MyCloset Pro. Everything AI is unlocked." : "Added to your account.";
+        return s.tier === "pro" && before?.tier !== "pro" ? "You're on MyCl00set Pro. Everything AI is unlocked." : "Added to your account.";
       }
     }
     await ent.refresh();
@@ -256,7 +256,7 @@ function CheckoutPanel({ summary, onClose, onPaid }: { summary: string; onClose:
           <button onClick={pay} disabled={!ready || paying} style={btn(TEXT, !ready || paying)}>{paying ? "PROCESSING..." : "PAY"}</button>
         </div>
         <p style={{ fontSize: 10, color: FAINT, textAlign: "center", margin: "14px 0 0", lineHeight: "15px" }}>
-          Payments are processed securely by Stripe. Your card details are never stored on MyCloset&apos;s servers.
+          Payments are processed securely by Stripe. Your card details are never stored on MyCl00set&apos;s servers.
         </p>
       </div>
     </div>

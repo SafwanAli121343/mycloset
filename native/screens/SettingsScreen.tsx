@@ -186,7 +186,7 @@ export default function SettingsScreen() {
     try {
       const res = await apiFetch("/api/user/export");
       const json = await res.text();
-      await Share.share({ message: json, title: "mycloset-export.json" });
+      await Share.share({ message: json, title: "mycl00set-export.json" });
     } catch {
       showAccountStatus("Export failed. Please try again.", "bad");
     } finally {

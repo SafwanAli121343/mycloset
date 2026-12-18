@@ -31,7 +31,7 @@ export function webPaymentsEnabled(): boolean {
 // one full wardrobe analysis). The "item_scan_2" id is kept so existing checkout links still work.
 export type WebProductId = "pro" | "item_scan_2" | "wardrobe_scan";
 export const WEB_PRODUCTS: Record<WebProductId, { name: string; cents: number; kind?: "item" | "wardrobe"; qty?: number }> = {
-  pro:           { name: "MyCloset Pro (monthly)", cents: 499 },
+  pro:           { name: "MyCl00set Pro (monthly)", cents: 499 },
   item_scan_2:   { name: "5 Item Analyses", cents: 99, kind: "item", qty: 5 },
   wardrobe_scan: { name: "Full Wardrobe Analysis", cents: 99, kind: "wardrobe", qty: 1 },
 };

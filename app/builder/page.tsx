@@ -613,7 +613,7 @@ export default function BuilderPage() {
                 </p>
                 <p style={{ fontSize: 11, color: "#888", lineHeight: 1.6, margin: 0, ...FONT }}>
                   {result.locked
-                    ? "Scoring outfits is a Pro feature. Upgrade in the MyCloset app."
+                    ? "Scoring outfits is a Pro feature. Upgrade in the MyCl00set app."
                     : result.serverError
                     ? "Couldn't score that outfit. Try again."
                     : !result.valid
@@ -932,7 +932,7 @@ export default function BuilderPage() {
                 </p>
                 <p style={{ fontSize: 11, color: "#888", lineHeight: 1.6, margin: 0, whiteSpace: "nowrap" }}>
                   {result.locked
-                    ? "Scoring outfits is a Pro feature. Upgrade in the MyCloset app."
+                    ? "Scoring outfits is a Pro feature. Upgrade in the MyCl00set app."
                     : result.serverError
                     ? "Couldn't score that outfit. Try again."
                     : !result.valid

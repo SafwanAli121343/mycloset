@@ -32,7 +32,7 @@ export async function POST(req: NextRequest) {
   // Pro only (within its monthly budget). A free user's purchased scores are spent only through
   // "Use score?" (/api/jobs), never here.
   const aiAllowed = billingUser ? (await consumeAiCredit(billingUser)).allowed : false;
-  if (!aiAllowed || !billingUser) return NextResponse.json({ error: "AI analysis requires MyCloset Pro." }, { status: 403 });
+  if (!aiAllowed || !billingUser) return NextResponse.json({ error: "AI analysis requires MyCl00set Pro." }, { status: 403 });
 
   let body: { garmentId?: string };
   try { body = await req.json(); }

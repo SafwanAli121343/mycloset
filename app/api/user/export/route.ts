@@ -38,7 +38,7 @@ export async function GET(req: NextRequest) {
     status: 200,
     headers: {
       "Content-Type": "application/json",
-      "Content-Disposition": `attachment; filename="mycloset-export-${userId}.json"`,
+      "Content-Disposition": `attachment; filename="mycl00set-export-${userId}.json"`,
     },
   });
 }

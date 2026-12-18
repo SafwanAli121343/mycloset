@@ -23,14 +23,14 @@ type Step = { href: string; title: string; text: string; freeText?: string; targ
 
 const ALL_STEPS: Step[] = [
   { href: "/closet", target: "closet.main", zone: { x: 0.06, y: 0.16, w: 0.88, h: 0.4 }, title: "MY CLOSET", where: "Open it any time with MY CLOSET on the main menu.",
-    text: "Every piece you own lives here; flip through with the arrows. The score, pros and cons and pairings on each piece are AI analysis, part of MyCloset Pro.",
+    text: "Every piece you own lives here; flip through with the arrows. The score, pros and cons and pairings on each piece are AI analysis, part of MyCl00set Pro.",
     freeText: "Every piece you own lives here; flip through with the arrows." },
   { href: "/add-item", target: "add.main", zone: { x: 0.08, y: 0.08, w: 0.84, h: 0.1 }, title: "ADD ITEMS", where: "Open it with ADD ITEM on the main menu.",
     text: "Add pieces by uploading a photo or pasting a product link. The details get filled in for you." },
   { href: "/calendar", target: "calendar.grid", roomBelow: true, title: "CALENDAR", where: "Open it with CALENDAR on the main menu.",
     text: "An outfit planned for every day of the month, matched to your weather. Tap a day to see it." },
   { href: "/outfits", target: "outfits.grid", title: "OUTFITS", where: "Open it with OUTFITS on the main menu.",
-    text: "Every outfit your closet can make, best first. Click a stack to spread it out. Outfit scores and analysis are part of MyCloset Pro.",
+    text: "Every outfit your closet can make, best first. Click a stack to spread it out. Outfit scores and analysis are part of MyCl00set Pro.",
     freeText: "Every outfit your closet can make. Click a stack to spread it out." },
   { href: "/builder", target: "builder.slots", title: "BUILD", where: "Open it with BUILDER on the main menu.",
     text: "Put together your own outfit, piece by piece, and see how it scores.",
@@ -38,7 +38,7 @@ const ALL_STEPS: Step[] = [
   { href: "/preview", target: "preview.slot", title: "PREVIEW", where: "Open it with PREVIEW on the main menu.",
     text: "Thinking of buying something? See how it would fit your wardrobe before you buy it." },
   { href: "/wardrobe-analysis", target: "wardrobe.box", title: "WARDROBE", where: "Open it with WARDROBE on the main menu.",
-    text: "Your wardrobe report: an overall score, plus the gaps, missing colors and weaknesses to work on next. The report needs MyCloset Pro (or a one-time Full Wardrobe Analysis)." },
+    text: "Your wardrobe report: an overall score, plus the gaps, missing colors and weaknesses to work on next. The report needs MyCl00set Pro (or a one-time Full Wardrobe Analysis)." },
   { href: "/upgrade", target: "upgrade.plans", title: "UPGRADE", where: "Open it with UPGRADE on the main menu.",
     text: "Go Pro for every AI feature, or buy a one-time item score or full wardrobe analysis, right here." },
   { href: "/settings", settingsPage: "FEEDBACK", target: "settings.feedback", zone: { x: 0.08, y: 0.18, w: 0.84, h: 0.4 }, title: "FEEDBACK", where: "Open SETTINGS on the main menu, then flip to FEEDBACK with the arrows.",
@@ -472,7 +472,7 @@ export default function Tutorial() {
       <div style={{ position: "fixed", inset: 0, zIndex: 10001, background: DIM, display: "flex", alignItems: "center", justifyContent: "center", ...FONT }}>
         <div style={{ background: "#fff", padding: "28px 32px", width: 300, maxWidth: "88vw", textAlign: "center" }}>
           <p style={{ fontSize: 16, fontWeight: 700, letterSpacing: "0.14em", margin: 0 }}>TUTORIAL?</p>
-          <p style={{ fontSize: 13, color: "#555", margin: "8px 0 0" }}>A quick walk through everything MyCloset can do.</p>
+          <p style={{ fontSize: 13, color: "#555", margin: "8px 0 0" }}>A quick walk through everything MyCl00set can do.</p>
           <div style={{ display: "flex", gap: 36, justifyContent: "center", marginTop: 22 }}>
             <button onClick={() => answer(false)} style={btn("#aaa")}>NO</button>
             <button onClick={() => answer(true)} style={btn("#111")}>YES</button>

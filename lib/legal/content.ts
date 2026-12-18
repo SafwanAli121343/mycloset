@@ -12,27 +12,27 @@ const LAST_UPDATED = "November 5, 2026";
 export const TERMS_SECTIONS: LegalSection[] = [
   {
     heading: "1. Acceptance of Terms",
-    body: "By creating an account or using MYCLOSET (the \"Service\") you agree to these Terms of Service (\"Terms\"). If you do not agree, do not use the Service. These Terms form a binding agreement between you and MYCLOSET (\"we\", \"us\", \"our\"). These Terms were last updated August 22, 2026.",
+    body: "By creating an account or using MYCL00SET (the \"Service\") you agree to these Terms of Service (\"Terms\"). If you do not agree, do not use the Service. These Terms form a binding agreement between you and MYCL00SET (\"we\", \"us\", \"our\"). These Terms were last updated August 22, 2026.",
   },
   {
     heading: "2. Eligibility",
-    body: "You must be at least 13 years old (16 in the EU/EEA) to use MYCLOSET. By using the Service, you represent that you meet this requirement. We do not knowingly collect data from children under 13.",
+    body: "You must be at least 13 years old (16 in the EU/EEA) to use MYCL00SET. By using the Service, you represent that you meet this requirement. We do not knowingly collect data from children under 13.",
   },
   {
     heading: "3. License to Use",
-    body: "We grant you a personal, non-exclusive, non-transferable, revocable license to use the Service for your personal, non-commercial wardrobe management. You may not sublicense, sell, or transfer this license. All rights not expressly granted are reserved by MYCLOSET.",
+    body: "We grant you a personal, non-exclusive, non-transferable, revocable license to use the Service for your personal, non-commercial wardrobe management. You may not sublicense, sell, or transfer this license. All rights not expressly granted are reserved by MYCL00SET.",
   },
   {
     heading: "4. Your Content",
-    body: "You retain ownership of the photos and other content you upload (\"Your Content\"). By uploading content you grant MYCLOSET a limited, worldwide, royalty-free license to store, process, and display Your Content solely to provide the Service to you. You represent that you have the right to submit Your Content and that doing so does not infringe any third party's rights.",
+    body: "You retain ownership of the photos and other content you upload (\"Your Content\"). By uploading content you grant MYCL00SET a limited, worldwide, royalty-free license to store, process, and display Your Content solely to provide the Service to you. You represent that you have the right to submit Your Content and that doing so does not infringe any third party's rights.",
   },
   {
     heading: "5. URL Import",
-    body: "When you provide a product URL, you direct MYCLOSET to retrieve information from that URL on your behalf, in the same way a browser retrieves a page you navigate to. Retrieved content is stored solely within your private wardrobe and is not shared publicly. Some sites may block automated access; MYCLOSET will notify you when a URL cannot be imported.",
+    body: "When you provide a product URL, you direct MYCL00SET to retrieve information from that URL on your behalf, in the same way a browser retrieves a page you navigate to. Retrieved content is stored solely within your private wardrobe and is not shared publicly. Some sites may block automated access; MYCL00SET will notify you when a URL cannot be imported.",
   },
   {
     heading: "6. Subscriptions and Payments",
-    body: "MYCLOSET offers paid subscription plans and one-time purchases, available exclusively as in-app purchases through the Apple App Store and Google Play. Apple or Google is the merchant of record for every purchase and bills your payment method directly; we do not process payments ourselves and never see or store your card number, CVV, or bank account details. Subscriptions automatically renew at the end of each billing period (monthly, as selected) at the then-current price unless canceled before the renewal date, per Apple's or Google's respective billing terms. We use RevenueCat, Inc. to receive purchase and subscription event data from Apple and Google on our behalf and to determine your plan entitlement; RevenueCat does not process your payment method. You may cancel your subscription at any time through your App Store or Google Play account settings; access continues until the end of the current billing period. Refund requests must be made to Apple or Google respectively, per their refund policies. We cannot issue refunds directly.",
+    body: "MYCL00SET offers paid subscription plans and one-time purchases, available exclusively as in-app purchases through the Apple App Store and Google Play. Apple or Google is the merchant of record for every purchase and bills your payment method directly; we do not process payments ourselves and never see or store your card number, CVV, or bank account details. Subscriptions automatically renew at the end of each billing period (monthly, as selected) at the then-current price unless canceled before the renewal date, per Apple's or Google's respective billing terms. We use RevenueCat, Inc. to receive purchase and subscription event data from Apple and Google on our behalf and to determine your plan entitlement; RevenueCat does not process your payment method. You may cancel your subscription at any time through your App Store or Google Play account settings; access continues until the end of the current billing period. Refund requests must be made to Apple or Google respectively, per their refund policies. We cannot issue refunds directly.",
   },
   {
     heading: "7. Auto-Renewal Disclosure",
@@ -40,7 +40,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
   },
   {
     heading: "8. Game Mode and Bot Opponents",
-    body: "Game mode opponents (bots) are curated characters with wardrobes assembled from publicly available product data and fictional metadata. Any resemblance to real persons is coincidental. As MYCLOSET grows, real user wardrobes may be used as anonymous opponents, but only with your explicit opt-in. You may opt in or out at any time through Settings. If you opt in: only scoring metadata is used (brand, category, style tags); no personal information or photos are shared; items you mark private never appear in game mode.",
+    body: "Game mode opponents (bots) are curated characters with wardrobes assembled from publicly available product data and fictional metadata. Any resemblance to real persons is coincidental. As MYCL00SET grows, real user wardrobes may be used as anonymous opponents, but only with your explicit opt-in. You may opt in or out at any time through Settings. If you opt in: only scoring metadata is used (brand, category, style tags); no personal information or photos are shared; items you mark private never appear in game mode.",
   },
   {
     heading: "9. Prohibited Conduct",
@@ -48,7 +48,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
   },
   {
     heading: "10. Intellectual Property",
-    body: "MYCLOSET and its original content (algorithms, scoring engine, design, UI, and software) are owned by MYCLOSET. Nothing in these Terms transfers any intellectual property rights to you other than the limited license in Section 3.",
+    body: "MYCL00SET and its original content (algorithms, scoring engine, design, UI, and software) are owned by MYCL00SET. Nothing in these Terms transfers any intellectual property rights to you other than the limited license in Section 3.",
   },
   {
     heading: "11. Disclaimer of Warranties",
@@ -56,7 +56,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
   },
   {
     heading: "12. Limitation of Liability",
-    body: "TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, MYCLOSET SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR DATA, ARISING FROM YOUR USE OF THE SERVICE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY TO YOU FOR CLAIMS ARISING FROM THESE TERMS OR THE SERVICE SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNTS YOU HAVE PAID TO US IN THE TWELVE MONTHS PRIOR TO THE CLAIM, OR (B) FIFTY US DOLLARS ($50).",
+    body: "TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, MYCL00SET SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR DATA, ARISING FROM YOUR USE OF THE SERVICE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY TO YOU FOR CLAIMS ARISING FROM THESE TERMS OR THE SERVICE SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNTS YOU HAVE PAID TO US IN THE TWELVE MONTHS PRIOR TO THE CLAIM, OR (B) FIFTY US DOLLARS ($50).",
   },
   {
     heading: "13. Account Deletion",
@@ -76,7 +76,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
   },
   {
     heading: "17. Apple App Store: Additional Terms",
-    body: "These Terms are entered into between you and MYCLOSET only, not with Apple Inc. Apple is not responsible for the Service and has no obligation to furnish any maintenance or support services for it. Apple has no warranty obligations with respect to the Service, except to refund any applicable purchase price to you. Apple is not responsible for addressing any claims by you or a third party relating to the Service. If there is a claim that the Service infringes a third party's intellectual property, Apple is not responsible for the investigation or settlement of such claim. Apple and Apple's subsidiaries are third-party beneficiaries of these Terms and may enforce these Terms against you. Our EULA is available at https://mycloset-production-a2c2.up.railway.app/eula.",
+    body: "These Terms are entered into between you and MYCL00SET only, not with Apple Inc. Apple is not responsible for the Service and has no obligation to furnish any maintenance or support services for it. Apple has no warranty obligations with respect to the Service, except to refund any applicable purchase price to you. Apple is not responsible for addressing any claims by you or a third party relating to the Service. If there is a claim that the Service infringes a third party's intellectual property, Apple is not responsible for the investigation or settlement of such claim. Apple and Apple's subsidiaries are third-party beneficiaries of these Terms and may enforce these Terms against you. Our EULA is available at https://mycloset-production-a2c2.up.railway.app/eula.",
   },
   { heading: "18. Contact", body: "Questions about these Terms? Email alizsafwan@outlook.com." },
 ];
@@ -84,7 +84,7 @@ export const TERMS_SECTIONS: LegalSection[] = [
 export const PRIVACY_SECTIONS: LegalSection[] = [
   {
     heading: "1. About This Policy",
-    body: "This Privacy Policy explains how MYCLOSET (\"we\", \"us\", \"our\") collects, uses, shares, and protects your personal information when you use the MYCLOSET app or website. It also explains the rights you have over your data. Effective date: September 25, 2026. This policy applies to all users worldwide, with additional disclosures for EU/EEA residents (GDPR) and California residents (CalOPPA / CCPA).",
+    body: "This Privacy Policy explains how MYCL00SET (\"we\", \"us\", \"our\") collects, uses, shares, and protects your personal information when you use the MYCL00SET app or website. It also explains the rights you have over your data. Effective date: September 25, 2026. This policy applies to all users worldwide, with additional disclosures for EU/EEA residents (GDPR) and California residents (CalOPPA / CCPA).",
   },
   {
     heading: "2. What We Collect",
@@ -112,7 +112,7 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
   },
   {
     heading: "8. Children's Privacy",
-    body: "MYCLOSET is not directed to children under 13 (or under 16 in the EU/EEA), and we do not knowingly collect information from anyone under those ages. If you believe a child has created an account, contact us at alizsafwan@outlook.com and we will delete the account promptly.",
+    body: "MYCL00SET is not directed to children under 13 (or under 16 in the EU/EEA), and we do not knowingly collect information from anyone under those ages. If you believe a child has created an account, contact us at alizsafwan@outlook.com and we will delete the account promptly.",
   },
   {
     heading: "9. Cookies and Tracking",
@@ -128,18 +128,18 @@ export const PRIVACY_SECTIONS: LegalSection[] = [
   },
   {
     heading: "12. Contact",
-    body: "Data controller: MYCLOSET (individual developer, Safwan Ali). For any privacy questions, rights requests, or complaints: alizsafwan@outlook.com. We respond to all requests within 30 days.",
+    body: "Data controller: MYCL00SET (individual developer, Safwan Ali). For any privacy questions, rights requests, or complaints: alizsafwan@outlook.com. We respond to all requests within 30 days.",
   },
 ];
 
 export const EULA_SECTIONS: LegalSection[] = [
   {
     heading: "1. Parties",
-    body: "This End User License Agreement (\"EULA\") is a legal agreement between you (\"User\") and MYCLOSET (\"Licensor\"). IMPORTANT: Apple Inc. and Google LLC are not parties to this EULA and have no obligations or responsibilities with respect to the MYCLOSET application. Apple has no warranty obligation for the application, other than to refund the purchase price of the application to you in accordance with Apple's terms. This EULA is between you and MYCLOSET only.",
+    body: "This End User License Agreement (\"EULA\") is a legal agreement between you (\"User\") and MYCL00SET (\"Licensor\"). IMPORTANT: Apple Inc. and Google LLC are not parties to this EULA and have no obligations or responsibilities with respect to the MYCL00SET application. Apple has no warranty obligation for the application, other than to refund the purchase price of the application to you in accordance with Apple's terms. This EULA is between you and MYCL00SET only.",
   },
   {
     heading: "2. License Grant",
-    body: "Subject to the terms of this EULA, MYCLOSET grants you a personal, non-exclusive, non-transferable, revocable license to install and use the MYCLOSET application (the \"App\") on any Apple-branded device or Android device that you own or control, solely for your personal, non-commercial wardrobe management. This license does not include the right to sublicense, sell, redistribute, or create derivative works of the App.",
+    body: "Subject to the terms of this EULA, MYCL00SET grants you a personal, non-exclusive, non-transferable, revocable license to install and use the MYCL00SET application (the \"App\") on any Apple-branded device or Android device that you own or control, solely for your personal, non-commercial wardrobe management. This license does not include the right to sublicense, sell, redistribute, or create derivative works of the App.",
   },
   {
     heading: "3. Restrictions",
@@ -151,19 +151,19 @@ export const EULA_SECTIONS: LegalSection[] = [
   },
   {
     heading: "5. Maintenance and Support",
-    body: "MYCLOSET is solely responsible for providing any maintenance and support services with respect to the App, as required under applicable law and as described in our Terms of Service. Apple and Google have no obligation whatsoever to furnish any maintenance or support services with respect to the App.",
+    body: "MYCL00SET is solely responsible for providing any maintenance and support services with respect to the App, as required under applicable law and as described in our Terms of Service. Apple and Google have no obligation whatsoever to furnish any maintenance or support services with respect to the App.",
   },
   {
     heading: "6. Warranty",
-    body: "MYCLOSET is solely responsible for any product warranties, whether express or implied by law, to the extent not effectively disclaimed. In the event of any failure of the App to conform to any applicable warranty, you may notify Apple (for iOS) or Google (for Android) and they may refund the purchase price, if any, for the App to you. To the maximum extent permitted by applicable law, Apple and Google will have no other warranty obligation whatsoever with respect to the App, and any other claims, losses, liabilities, damages, costs, or expenses attributable to any failure to conform to any warranty will be MYCLOSET's sole responsibility.",
+    body: "MYCL00SET is solely responsible for any product warranties, whether express or implied by law, to the extent not effectively disclaimed. In the event of any failure of the App to conform to any applicable warranty, you may notify Apple (for iOS) or Google (for Android) and they may refund the purchase price, if any, for the App to you. To the maximum extent permitted by applicable law, Apple and Google will have no other warranty obligation whatsoever with respect to the App, and any other claims, losses, liabilities, damages, costs, or expenses attributable to any failure to conform to any warranty will be MYCL00SET's sole responsibility.",
   },
   {
     heading: "7. Product Claims",
-    body: "MYCLOSET, not Apple or Google, is responsible for addressing any claims by you or any third party relating to the App or your possession and/or use of the App, including but not limited to: (a) product liability claims; (b) any claim that the App fails to conform to any applicable legal or regulatory requirement; and (c) claims arising under consumer protection or similar legislation.",
+    body: "MYCL00SET, not Apple or Google, is responsible for addressing any claims by you or any third party relating to the App or your possession and/or use of the App, including but not limited to: (a) product liability claims; (b) any claim that the App fails to conform to any applicable legal or regulatory requirement; and (c) claims arising under consumer protection or similar legislation.",
   },
   {
     heading: "8. Intellectual Property Rights",
-    body: "In the event of any third-party claim that the App or your possession and use of the App infringes a third party's intellectual property rights, MYCLOSET, not Apple or Google, will be solely responsible for the investigation, defense, settlement, and discharge of any such intellectual property infringement claim.",
+    body: "In the event of any third-party claim that the App or your possession and use of the App infringes a third party's intellectual property rights, MYCL00SET, not Apple or Google, will be solely responsible for the investigation, defense, settlement, and discharge of any such intellectual property infringement claim.",
   },
   {
     heading: "9. Legal Compliance",
@@ -175,7 +175,7 @@ export const EULA_SECTIONS: LegalSection[] = [
   },
   {
     heading: "11. Termination",
-    body: "This EULA is effective until terminated. Your rights under this EULA will terminate automatically without notice from MYCLOSET if you fail to comply with any term of this EULA. Upon termination of this EULA, you shall cease all use of the App and destroy all copies of the App in your possession.",
+    body: "This EULA is effective until terminated. Your rights under this EULA will terminate automatically without notice from MYCL00SET if you fail to comply with any term of this EULA. Upon termination of this EULA, you shall cease all use of the App and destroy all copies of the App in your possession.",
   },
   { heading: "12. Governing Law", body: "This EULA is governed by the laws of the State of California, USA, without regard to conflict-of-law principles." },
   { heading: "13. Contact", body: "Questions about this EULA? Contact us at alizsafwan@outlook.com." },
@@ -192,7 +192,7 @@ export const COOKIES_SECTIONS: LegalSection[] = [
   },
   {
     heading: "2. Cookies We Use",
-    body: "MYCLOSET uses only the following cookies, all of which are strictly necessary to operate the service. We do not use advertising cookies, cross-site tracking cookies, or third-party analytics cookies. mycloset_session: keeps you logged in between pages, contains a signed JWT identifying your session, httpOnly/Secure/SameSite=Strict, expires after 1 hour. mycloset_refresh: allows your session to be silently renewed without logging in again, scoped to the /api/auth/refresh path only, httpOnly/Secure/SameSite=Strict, expires after 30 days.",
+    body: "MYCL00SET uses only the following cookies, all of which are strictly necessary to operate the service. We do not use advertising cookies, cross-site tracking cookies, or third-party analytics cookies. mycloset_session: keeps you logged in between pages, contains a signed JWT identifying your session, httpOnly/Secure/SameSite=Strict, expires after 1 hour. mycloset_refresh: allows your session to be silently renewed without logging in again, scoped to the /api/auth/refresh path only, httpOnly/Secure/SameSite=Strict, expires after 30 days.",
   },
   {
     heading: "3. What We Do Not Use",

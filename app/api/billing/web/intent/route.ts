@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
     if (productId === "pro") {
       // Already Pro (from the app, a key, or the website): a second subscription would just
       // charge twice for the same thing.
-      if (resolveEntitlement(user).hasAI) return NextResponse.json({ error: "You already have MyCloset Pro." }, { status: 409 });
+      if (resolveEntitlement(user).hasAI) return NextResponse.json({ error: "You already have MyCl00set Pro." }, { status: 409 });
       // Drop any earlier unfinished checkout so there's only ever one pending subscription.
       const pending = await s.subscriptions.list({ customer, status: "incomplete", limit: 10 });
       for (const sub of pending.data) await s.subscriptions.cancel(sub.id).catch(() => {});

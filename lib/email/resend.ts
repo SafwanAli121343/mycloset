@@ -55,7 +55,7 @@ function codeEmailHtml(heading: string, code: string, bodyLine: string): string 
 export async function sendVerificationCodeEmail(to: string, code: string): Promise<void> {
   await sendEmail(
     to,
-    "Verify your MYCLOSET account",
+    "Verify your MYCL00SET account",
     codeEmailHtml("Verify your email", code, "Enter this code in the app to verify your account:")
   );
 }
@@ -63,7 +63,7 @@ export async function sendVerificationCodeEmail(to: string, code: string): Promi
 export async function sendPasswordResetCodeEmail(to: string, code: string): Promise<void> {
   await sendEmail(
     to,
-    "Reset your MYCLOSET password",
+    "Reset your MYCL00SET password",
     codeEmailHtml("Reset your password", code, "Enter this code in the app to reset your password:")
   );
 }
@@ -77,7 +77,7 @@ function escapeHtml(s: string): string {
 export async function sendFeedbackEmail(to: string, fromEmail: string, platform: string, message: string): Promise<void> {
   await sendEmail(
     to,
-    `MYCLOSET feedback from ${fromEmail}`,
+    `MYCL00SET feedback from ${fromEmail}`,
     `<div style="font-family: Arial, sans-serif; max-width: 560px; margin: 0 auto; padding: 24px;">
       <p style="color:#888; font-size:12px; margin:0 0 12px;">From ${escapeHtml(fromEmail)} · ${escapeHtml(platform)}</p>
       <div style="font-size:14px; color:#111; line-height:1.6; white-space:pre-wrap;">${escapeHtml(message)}</div>

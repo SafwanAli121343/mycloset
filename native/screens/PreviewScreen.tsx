@@ -1498,7 +1498,7 @@ export default function PreviewScreen() {
       ? await ImagePicker.requestCameraPermissionsAsync()
       : await ImagePicker.requestMediaLibraryPermissionsAsync();
     if (!perm.granted) {
-      showInputStatus(`mycloset needs ${fromCamera ? "camera" : "photo library"} access.`, "bad");
+      showInputStatus(`mycl00set needs ${fromCamera ? "camera" : "photo library"} access.`, "bad");
       return;
     }
     // quality 0.8 sent this whole photo to OpenAI as an inline base64 data URI (this app has

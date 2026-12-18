@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "MYCLOSET",
+    "name": "MYCL00SET",
     "slug": "mycloset",
     "owner": "myclosetapp2026",
     "version": "1.1.0",
@@ -11,9 +11,9 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.myclosetapp.mycloset",
       "infoPlist": {
-        "NSCameraUsageDescription": "MYCLOSET uses your camera to photograph clothing items you add to your wardrobe.",
-        "NSPhotoLibraryUsageDescription": "MYCLOSET lets you choose existing photos of clothing items to add to your wardrobe.",
-        "NSLocationWhenInUseUsageDescription": "MYCLOSET uses your location to fetch local weather so outfit suggestions and the calendar match real conditions.",
+        "NSCameraUsageDescription": "MYCL00SET uses your camera to photograph clothing items you add to your wardrobe.",
+        "NSPhotoLibraryUsageDescription": "MYCL00SET lets you choose existing photos of clothing items to add to your wardrobe.",
+        "NSLocationWhenInUseUsageDescription": "MYCL00SET uses your location to fetch local weather so outfit suggestions and the calendar match real conditions.",
         "NSAppTransportSecurity": {
           "NSAllowsLocalNetworking": true
         },
@@ -43,14 +43,14 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "MYCLOSET lets you choose existing photos of clothing items to add to your wardrobe.",
-          "cameraPermission": "MYCLOSET uses your camera to photograph clothing items you add to your wardrobe."
+          "photosPermission": "MYCL00SET lets you choose existing photos of clothing items to add to your wardrobe.",
+          "cameraPermission": "MYCL00SET uses your camera to photograph clothing items you add to your wardrobe."
         }
       ],
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "MYCLOSET uses your location to fetch local weather so outfit suggestions and the calendar match real conditions."
+          "locationWhenInUsePermission": "MYCL00SET uses your location to fetch local weather so outfit suggestions and the calendar match real conditions."
         }
       ],
       "expo-font"

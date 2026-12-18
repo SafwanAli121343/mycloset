@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Cookie Policy | MYCLOSET",
+  title: "Cookie Policy | MYCL00SET",
 };
 
 const FONT = { fontFamily: "Arial, sans-serif" };
@@ -12,7 +12,7 @@ export default function CookiesPage() {
     <main className="min-h-screen bg-white text-black" style={FONT}>
       <div className="max-w-2xl mx-auto px-6 py-16">
         <p className="text-xs uppercase tracking-[0.16em] text-gray-400 mb-3" style={FONT}>
-          MYCLOSET
+          MYCL00SET
         </p>
         <h1 className="text-2xl font-bold uppercase tracking-[0.06em] mb-2" style={FONT}>
           Cookie Policy
@@ -37,7 +37,7 @@ export default function CookiesPage() {
               2. Cookies We Use
             </h2>
             <p className="text-sm leading-relaxed text-gray-700 mb-4" style={FONT}>
-              MYCLOSET uses only the following cookies, all of which are strictly necessary to operate the service. We do not use advertising cookies, cross-site tracking cookies, or third-party analytics cookies.
+              MYCL00SET uses only the following cookies, all of which are strictly necessary to operate the service. We do not use advertising cookies, cross-site tracking cookies, or third-party analytics cookies.
             </p>
 
             <div className="overflow-x-auto">

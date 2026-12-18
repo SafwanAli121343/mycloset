@@ -912,7 +912,7 @@ export default function WardrobeAnalysisPage() {
             : credits > 0
             ? `You have ${credits} wardrobe ${credits === 1 ? "analysis" : "analyses"} available. Add a few more pieces first: a wardrobe analysis needs at least 5 items that make a complete outfit (a top, bottoms and shoes).`
             : PAYMENTS_LIVE
-            ? "Wardrobe analysis, gap tracking, and leveling all require AI. Upgrade, or buy a Full Wardrobe Analysis, in the MyCloset app."
+            ? "Wardrobe analysis, gap tracking, and leveling all require AI. Upgrade, or buy a Full Wardrobe Analysis, in the MyCl00set app."
             : "The wardrobe report isn't available on your account."}
         </p>
         {credits > 0 && enough && (

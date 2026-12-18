@@ -14,7 +14,7 @@ export function ProGate({ feature, children }: { feature: string; children: Reac
   return (
     <main className="center-lift" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 24, textAlign: "center", fontFamily: "Arial, sans-serif" }}>
       <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.16em", textTransform: "uppercase", margin: 0 }}>{PAYMENTS_LIVE ? `${feature} is a Pro feature` : `${feature} isn't available on your account`}</p>
-      {PAYMENTS_LIVE && <p style={{ fontSize: 12, color: "#888", marginTop: 8 }}>Upgrade in the MyCloset app to unlock it.</p>}
+      {PAYMENTS_LIVE && <p style={{ fontSize: 12, color: "#888", marginTop: 8 }}>Upgrade in the MyCl00set app to unlock it.</p>}
     </main>
   );
 }

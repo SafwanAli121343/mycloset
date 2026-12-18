@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
 
   const user = await getUserById(session.userId).catch(() => null);
   if (!user || !resolveEntitlement(user).hasAI) {
-    return NextResponse.json({ error: "Outfit scores are part of MyCloset Pro.", locked: true }, { status: 403 });
+    return NextResponse.json({ error: "Outfit scores are part of MyCl00set Pro.", locked: true }, { status: 403 });
   }
   const pre = await consumeAiCredit(user);
 

@@ -59,7 +59,7 @@ export default function SettingsPage() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "mycloset-export.json";
+      a.download = "mycl00set-export.json";
       document.body.appendChild(a);
       a.click();
       a.remove();

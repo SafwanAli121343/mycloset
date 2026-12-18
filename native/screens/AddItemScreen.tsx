@@ -172,7 +172,7 @@ export default function AddItemScreen() {
       ? await ImagePicker.requestCameraPermissionsAsync()
       : await ImagePicker.requestMediaLibraryPermissionsAsync();
     if (!perm.granted) {
-      showStatus(`mycloset needs ${fromCamera ? "camera" : "photo library"} access to add an item.`, "bad");
+      showStatus(`mycl00set needs ${fromCamera ? "camera" : "photo library"} access to add an item.`, "bad");
       return;
     }
     // See PreviewScreen's identical pickPhoto for why 0.5: a full-resolution photo at 0.8 sent

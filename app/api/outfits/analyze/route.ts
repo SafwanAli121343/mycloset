@@ -73,7 +73,7 @@ export async function POST(req: NextRequest) {
   const billingUser = await getUserById(session.userId).catch(() => null);
   const ent = billingUser ? resolveEntitlement(billingUser) : null;
   const aiAllowed = !!ent?.hasAI && (ent.tier !== "pro" || (await consumeAiCredit(billingUser!)).allowed);
-  if (!aiAllowed) return NextResponse.json({ error: "AI analysis requires MyCloset Pro." }, { status: 403 });
+  if (!aiAllowed) return NextResponse.json({ error: "AI analysis requires MyCl00set Pro." }, { status: 403 });
 
   const body = await req.json() as { outfitId?: string; year?: number; month?: number };
 

@@ -185,7 +185,7 @@ export default function DashboardPage() {
           className="text-3xl font-bold uppercase tracking-[0.04em] mb-2 text-black"
           style={FONT}
         >
-          MYCLOSET
+          MYCL00SET
         </p>
 
         <div className="border border-black divide-y divide-black w-64">
